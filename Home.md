@@ -8,4 +8,4 @@ See YouTube demo    Timejam     https://youtu.be/xTS19e5oXTU
 
  and latest video 19/10/2020    https://youtu.be/Wp_r62GhCJU  
 
- and  Timejam distance          https://youtu.be/r8i0oNYOA  ( shows Timejam working from a distance sucessfully )
+ and  Timejam distance          https://youtu.be/r8ci0oNYOA  ( shows Timejam working from a distance sucessfully )
